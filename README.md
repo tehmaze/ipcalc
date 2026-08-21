@@ -33,3 +33,13 @@ You can issue a ticket in GitHub: https://github.com/tehmaze/ipcalc/issues
 
 [![Build Status](https://travis-ci.org/tehmaze/ipcalc.svg?branch=master)](https://travis-ci.org/tehmaze/ipcalc)
 [![Code Health](https://landscape.io/github/tehmaze/ipcalc/master/landscape.svg)](https://landscape.io/github/tehmaze/ipcalc/master)
+
+
+## LAB EX14 Contribution
+
+This update demonstrates the GitHub fork and pull request workflow.
+
+## LAB EX14 Collaboration
+
+This project demonstrates collaborative development using Git and GitHub.
+The feature was developed on a separate branch and submitted through a pull request.
